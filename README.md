@@ -25,4 +25,7 @@ A "frozen" foundational build of the Steam legacy client (May 2024). This versio
 ---
 
 ## ⚖️ License
-The metadata and scripts in this repository are licensed under the **MIT License**. The binaries linked in the "Releases" section belong to their respective owners (Valve, etc.) and are provided here as a community mirror for educational and compatibility purposes.
+The metadata and scripts in this repository are licensed under the **MIT License**. The binaries linked in the "Releases" section belong to their respective owners.
+
+### Valve / Steam Acknowledgment
+The Legacy Steam Runtime binary is an **unmodified copy** of Valve Corporation's Steam client, preserved at a specific version (May 2024) for Wine interoperability purposes. Steam is a trademark of Valve Corporation. This redistribution is provided solely for **compatibility and educational purposes** — it enables users to run legally purchased games they already own. No modification, reverse engineering, or DRM circumvention is performed on Valve's software. If you are a rights holder and wish this asset removed, please open an issue.
